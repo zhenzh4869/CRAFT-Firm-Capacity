@@ -1,0 +1,16 @@
+gen_tech,period,gen_ccs_energy_load
+Coal,2023,0.24
+Gas,2023,0.18
+Biomass,2023,0.51
+Coal,2030,0.22
+Gas,2030,0.17
+Biomass,2030,0.47
+Coal,2040,0.16
+Gas,2040,0.12
+Biomass,2040,0.28
+Coal,2050,0.13
+Gas,2050,0.1
+Biomass,2050,0.24
+Coal,2060,0.11
+Gas,2060,0.08
+Biomass,2060,0.2

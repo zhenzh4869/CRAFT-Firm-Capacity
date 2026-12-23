@@ -1,0 +1,20 @@
+{
+  "source_scenario": "EEO",
+  "source_run_manifest_present": true,
+  "memory_formulation": "full-year-4h-v4-hydro-water-ccs-net-capacity",
+  "planning_reserve_transmission_rule": "endogenous_net_interchange_credited_at_firm_factor",
+  "planning_reserve_tx_firm_factor": 0.8,
+  "transmission_dispatch_rule": "monthly_directional_transmission_fixed_to_power_only",
+  "source_prr_sha256": "eb9fc30b11373e0639e6a41f7a214c4ddc52c20fd38c75d757ef24a88dc2ab82",
+  "base_load_sha256": "437190c3ee6d4d1686351df7fee3a12a20680448bc3fd050e657cb212fd3f238",
+  "currency_to_cny": 7.0,
+  "formula": "monthly = FX * sum_month(allocation_share * alpha * raw_dual) / annual_present_value_factor; annual = sum(monthly)",
+  "files": {
+    "capacity_events.csv": "72e0f1985d0014a662d23c8711928201fbec7a18d5178367c9a10d4b8ae393c1",
+    "annual_capacity_price.csv": "d719d6f2fee78b29180f93445d01034f63f5c3c9de374a74d898b99f4186c87f",
+    "monthly_capacity_price.csv": "916bef8943e8f2922f1f865fd9935d1fff2fb6292f78eada6d2fcd08415d16ba",
+    "capacity_allocation.csv": "18d307355a38f1ab2bb427c880c54105279bfd1371aa3b405725e024ba6437c0"
+  },
+  "scope": "Xinjiang. EEO event intervals expanded to four-hour flags and checked against both MFC and AFC input records.",
+  "purpose": "Standalone chemical example. Regenerate EEO signals for a coupled national power run."
+}

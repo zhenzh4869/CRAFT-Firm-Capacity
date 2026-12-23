@@ -1,0 +1,23 @@
+# Local environments, credentials and solver outputs
+.env
+.env.*
+*.lic
+*.key
+*.pem
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+*.sol
+*.julia*.cache*
+~$*
+.DS_Store
+
+# Working copies and model results
+/results/
+inputs_download/
+
+# Time series available from the corresponding author
+variable_capacity_factors.csv
+hydro_timeseries.csv

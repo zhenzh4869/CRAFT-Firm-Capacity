@@ -1,0 +1,8 @@
+{
+  "source_scenario": "POWER_ONLY",
+  "currency_to_cny": 7.0,
+  "csv_unit": "CNY/kWh",
+  "PRICE_E_unit": "CNY/MWh",
+  "discount_removed_by": "power_model.jl",
+  "chemical_hourly_expansion": "cyclic linear interpolation of four-hour anchors"
+}

@@ -1,0 +1,5 @@
+# Keep the exact bytes used in model input checksums on every platform.
+*.csv -text
+*.json -text
+*.xlsx binary
+*.gz binary
